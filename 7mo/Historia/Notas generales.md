@@ -241,3 +241,4 @@ El manifiesto del UNA-Bomber nos permite ver que es lo que sucede cuando una men
 
 # Relfexión carnalito de DeepSeek 
 
+En el caso de la vida de Liang Wenfeng se puede ver que, a pesar de que en muchas ocasiones se llegue a creer que si se empieza a trabajar 
