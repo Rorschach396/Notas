@@ -230,3 +230,11 @@ Notas exposiciones de negocios compañeros
 - Cuando nomás usas, cualquier cosa se puede volver desechable 
 - Pura banda que pensaba como mi compa el ted 
 - Acracia: 
+
+# reflexión post-humanismo 
+
+Theodore John Kaczynski fue un matemático que, después de formar parte de un experimento de la CIA conducido por Henry Murray, empezó a realizar atentados terroristas a lo largo de Estados Unidos. Dentro de su manifiesto se tratan diferentes puntos relacionados con la sociedad en que vivimos hoy en día y como es que la forma en la que, debido a la revolución industrial, se pierden pilares fundamentales para poder alcanzar la autorrealización. 
+
+En su manifiesto titulado "la sociedad industrial y su futuro" se trata de profundizar como es que la revolución industrial permitió mejorar la calidad de vida de las personas sin considerar los impactos cognitivos que tendría en las personas que viven en esta sociedad. El principal enfoque que tiene este manifiesto está relacionado en como la facilidad para poder vivir de forma "simple" (sin tener que preocuparse por obtener alimento y sin tener que preocuparse por poder sobrevivir cada día) ha empeorado la salud mental y ha generado que las personas no puedan alcanzar la satisfacción que da obtener el alimento que se consume cada día. A pesar de que, en muchas ocasiones, pueda llegar a dar puntos validos no se puede eliminar el hecho de que tiene ciertas incoherencias relacionadas con su raciocinio y su enfoque pesimista en la sociedad. Sumado a esto en ciertos momentos muestra que tiene una tendencia a ser redundante en sus ideas y genera argumentos que carecen de fundamento. A pesar de todo esto se pudo ver que, en ciertos puntos, tiene un fundamento  claro y pudo predecir la forma en la que se desenvolvería la sociedad en un futuro relativamente cercano; debido a esto se puede concluir que "hasta un reloj descompuesto puede dar dos veces bien la hora al día". 
+
+El manifiesto del UNA-Bomber nos permite ver que es lo que sucede cuando una mente brillante pierde el camino y se queda ciclado en una sola forma de pensamiento. 
