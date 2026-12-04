@@ -26,7 +26,7 @@ La carga teórica que se tuvo de las ambos medicamentos es de:
 
 - 187.5mg de Heparina por cada gramo de fibra (en el caso de las fibras que tenían heparina)
 - 0.156mg de  Decorina por cada gramo de fibra (en el caso de las fibras que contenían decorina)
-- Estas dos proporciones fueron incluidas en la fibra de PPHD 
+- Estas dos proporciones fueron agregadas a la solución de 
 
 Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una velocidad de 30.5 rad/min. Las condiciones a las que se realizó con los siguientes parámetros: 
 
