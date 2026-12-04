@@ -31,5 +31,7 @@ La carga teórica que se tuvo de las ambos medicamentos es de:
 Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una velocidad de 30.5 rad/min. Las condiciones a las que se realizó con los siguientes parámetros: 
 
 - Distancia de recepción de 8 cm
-- Velocidad de inyección de 4mL/h 
-- 
+- Velocidad de inyección de 4mL/h  del núcleo de la sutura 
+- Velocidad de inyección de 2mL/h de la capa externa de la sutura 
+- Humedad ambiental de 45% $\pm$ 2% 
+
