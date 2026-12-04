@@ -4,7 +4,21 @@
 - Poliamida-6 (PA-6)
 - Heparina: Glicosaminoglicano  muy sulfatado que se utiliza ampliamente como anticoagulante inyectable, como dato curioso: Este tiene la densidad de carga más alta conocida de todas las biomoléculas. 
 - Decorina:
+- Hexafloruroisopropanol  (HFIP): Solvente utilizado para poder disolver los dos polímeros utilizados para hacer la sutura 
+- También se utilizó $NaCl,KCl,KH_{2}PO_{4}\cdot12H_{2}O$
 
 # Procedimiento para realizar las fibras utilizadas como sutura 
 
 Las fibras utilizadas para realizar las suturas fueron hechas a través de electroilado (el electrospining) donde se utilizó una aguja coaxial (tiene una parte exterior y una parte interior) y se inyectó de forma simultanea un líquido en la parte exterior y uno en la parte interior. 
+
+- El PA-6 fue inyectado en la parte interna de la aguja coaxial 
+- El PLLA fue puesto en la parte externa de la aguja coaxial 
+
+Ambas fueron disueltas en 10 ml de HFPI 
+
+La concentración de heparina que se utilizó fue de 0.3 y la concentración de decorina que se utilizó fue de 0.25 mg. La nomenclatura que se utilizó fue la siguiente: 
+
+- PP: Solo los dos polímeros PA-6 y PLLA 
+- PPH: PA-PLLA con heparina 
+- PPD PA-PLLA con decorina 
+- 
