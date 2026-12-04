@@ -65,3 +65,12 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 - Las pruebas de tensión mostraron una tendencia a aumentar cuando pasaba el tiempo, la sutura PPHD fue la más chida en todas las semanas de prueba y pudo igualar (casi) al grupo control en la semana 6 
 - Las fibrillas de colágeno tendinoso fueron caracterizadas por TEM a las 6 semanas de la operación las muestras de PP y PPH presentaron un tamaño de fibra menor a comparación del control, mientras que en el grupo de PPD y PPHD las fibras fueron más gruesas que las del grupo control. 
 - Inflamación postoperatoria: 
+
+
+| Gupo | Núcleo | Coraza                |
+| ---- | ------ | --------------------- |
+| PP   | PA-6   | PLLA                  |
+| PPH  | PA-6   | PLLA + Heparina       |
+| PPD  | PA-6   | PLLA + DCN            |
+| PPHD | PA-6   | PLLA + Heparina + DCN |
+
