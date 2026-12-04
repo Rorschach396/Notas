@@ -60,4 +60,4 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 	- PPHD:292MPa
 	- PROLENE: (muestra comercial) 270MPa
 - Para la viabilidad celular bajo diferentes suturas se utilizó la tintura del canserbero (vida/muerte) después de 3 días de co-cultivo con las suturas, en este se puede ver las células permanecieron viables incluso después de 3 días de cultivo 
-- Gracias al análisis CCK-8 realizado con las muestras de 
+- El diámetro del tendón de los grupos experimentales mostró una tendencia a disminuir conforme pasan los días, mientras que el diámetro de los tendones que no fueron intervenidos tendió a aumentar, en el caso de la fibra PPHD se pudo ver que tuvo un diámetro mucho menor que el de las demás y que a la 16 semana era prácticamente igual que el del control 
