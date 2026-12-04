@@ -49,3 +49,14 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 - Para estudiar el efecto de la decorina en la diferenciación de las células troncales del tendon se utilizó inmunohistoquímica cuando las células alcanzaron un numero relativamente considerable ($10{^6}$células por cada pozo) se le agregaron 0.25 $\frac{\mu{}g}{mL}$  y fueron cultivadas por 24 horas para luego ser colocadas en paraformaldehyde para obtener los cortes histiológicos.  
 - Para poder determinar el efecto que tenía la decorina en la diferenciación celular se realizaron pruebas QPCR (RT Q-PCR) para poder detectar la expresión de genes como el factor de transcripción, tenomodulin, col 1, col 3
 - Para las pruebas In Vivo: 36 ratas de 4 semanas, todas hembras del tipo SD, estas fueron separadas en 4 grupos de forma aleatoria, la patita izquierda de la rata fue en la que se hicieron las pruebas, para realizar la sutura se utilizó el método de sutura de Kessler. Los modelos animales fueron sacrificadas en 3 diferentes tiempos después de la operación: 1 semana, 3 semanas y 6 semanas. Se realizó pruebas de inmunohistoquímica, una vista TEM del tendon y pruebas de tracción a los tendones. 
+
+# Resultados
+
+- En la medición del OD (resultado obtenido con el CCK-8) se pudo ver que en el segundo día, en las muestras de PPH, PPD y PPHD incrementó y en el tercer día disminuyó. Este fenómeno se atribuye a que la carga de H y P generó una proliferación rápida de las células, tan rápida que para el tercer día se empezaron a matar entre si . 
+- En el caso de las pruebas mecánicas (de la sutura solita, sin la rata) se pudo encontrar que la tensión máxima de fractura fue de: 
+	- PPH:168 MPa
+	- PP:221MPa
+	- PPD:231MPa
+	- PPHD:292MPa
+	- PROLENE: (muestra comercial) 270MPa
+- 
