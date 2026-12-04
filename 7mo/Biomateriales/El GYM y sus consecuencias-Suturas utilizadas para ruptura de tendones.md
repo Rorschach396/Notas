@@ -21,4 +21,9 @@ La concentración de heparina que se utilizó fue de 0.3 y la concentración de 
 - PP: Solo los dos polímeros PA-6 y PLLA 
 - PPH: PA-PLLA con heparina 
 - PPD PA-PLLA con decorina 
-- 
+- PPHD: PA-PLLA con heparina y decorina 
+La carga teórica que se tuvo de las ambos medicamentos es de: 
+
+- 187.5mg de Heparina por cada gramo de fibra (en el caso de las fibras que tenían heparina)
+- 0.156mg de  Decorina por cada gramo de fibra (en el caso de las fibras que contenían decorina)
+- Estas dos proporciones fueron incluidas en la fibra de PPHD 
