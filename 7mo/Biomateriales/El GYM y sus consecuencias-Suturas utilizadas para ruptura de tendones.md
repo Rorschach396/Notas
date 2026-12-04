@@ -41,4 +41,4 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 - Se utilizaron soluciones de decorina con diferentes gradientes de concentración: 0.1, 0.2, 0.25, 0.5, 1.0 y 2.0 $\frac{\mu{}g}{mL}$ 
 - Las suturas también fueron probadas a través del ensayo CCK-8
 - Se utilizó tinción vivo/muerto para determinar la viabilidad celular de los cultivos en la estructura
-- Unas pocas células troncales del tendon ($8\times 10{^4}$ células por cada sutura) se colocaron en cada una de las suturas 
+- Unas pocas células troncales del tendon ($8\times 10{^4}$ células por cada sutura) se colocaron en cada una de las suturas, al tercer día las células fueron incubadas en una solución de calcein-AM/PI
