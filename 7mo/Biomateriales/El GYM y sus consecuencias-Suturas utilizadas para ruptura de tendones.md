@@ -40,5 +40,10 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 - Para poder medir la proliferación de las células troncales del tendon (Tendon Stem Cells) se utilizó el ensayo CCK-8
 - Se utilizaron soluciones de decorina con diferentes gradientes de concentración: 0.1, 0.2, 0.25, 0.5, 1.0 y 2.0 $\frac{\mu{}g}{mL}$ 
 - Las suturas también fueron probadas a través del ensayo CCK-8
+	- CCK-8: Su nombre viene de Cell Counting Kit-8, se basa en una sal de tetrazolio (WST-8), esta sal puede ser reducida por enzimas presentes en la célula, por o que cuando un transportador de electrones (normalmente 1metoxy PSM) se encuentra presente, el WST-8 se reduce a formazán. El formazán es un compuesto de color amarillo/naranja. Esta prueba nos permite ver que tan activas están las deshidrogenasas presentes en la población celular dependiendo del color del cultivo. 
 - Se utilizó tinción vivo/muerto para determinar la viabilidad celular de los cultivos en la estructura
 - Unas pocas células troncales del tendon ($8\times 10{^4}$ células por cada sutura) se colocaron en cada una de las suturas, al tercer día las células fueron incubadas en una solución de calcein-AM/PI
+	- Calcein-AM/PI: Prueba que permite distinguir y cuantificar la cantidad de células vivas y muertas (con membrana comprometida), esto se hace a través de la permeabilidad de la membrana. 
+		- Calcein-AM: Esta molécula no es fluorescente y es altamente lipofílico, por lo que puede atravesar de forma muy fácil la membrana celular, cuando entra interactúa con las esterasas intracelulares y se hidroliza convirtiéndose en calceína, esta molécula es muy polar y muy fluorescente. La calceína ya no puede salir de la célula, por lo que se retiene dentro de la célula con membrana intacta y metabolismo esterásico activo. 
+		- Yoduro de Propidio: Es el poderosísimo PI, este es un compuesto que no puede atravesar la membrana de una célula viva, pero en las células que tienen la membrana dañada o comprometida puede entrar e intercalarse en el ADN, este produce una fuerte fluoresencia roja. 
+- 
