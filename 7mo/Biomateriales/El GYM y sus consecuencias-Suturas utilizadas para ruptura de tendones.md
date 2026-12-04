@@ -60,3 +60,4 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 	- PPHD:292MPa
 	- PROLENE: (muestra comercial) 270MPa
 - Para la viabilidad celular bajo diferentes suturas se utilizó la tintura del canserbero (vida/muerte) después de 3 días de co-cultivo con las suturas, en este se puede ver las células permanecieron viables incluso después de 3 días de cultivo 
+- Gracias al análisis CCK-8 realizado con las muestras de 
