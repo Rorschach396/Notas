@@ -64,3 +64,4 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 - En el caso de la adhesión se pudo encontrar que al inicio todas las suturas presentaban una adherencia de a madres, pero al paso del tiempo la muestra de PPHD fue la que se acercó más a la marca de control 
 - Las pruebas de tensión mostraron una tendencia a aumentar cuando pasaba el tiempo, la sutura PPHD fue la más chida en todas las semanas de prueba y pudo igualar (casi) al grupo control en la semana 6 
 - Las fibrillas de colágeno tendinoso fueron caracterizadas por TEM a las 6 semanas de la operación las muestras de PP y PPH presentaron un tamaño de fibra menor a comparación del control, mientras que en el grupo de PPD y PPHD las fibras fueron más gruesas que las del grupo control. 
+- Inflamación postoperatoria: 
