@@ -35,3 +35,4 @@ Las fibras fueron colocadas en una solución y luego enrolladas en un tuvo a una
 - Velocidad de inyección de 2mL/h de la capa externa de la sutura 
 - Humedad ambiental de 45% $\pm$ 2% 
 
+Después de realizar el proceso de 
